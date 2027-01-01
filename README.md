@@ -1,27 +1,28 @@
-# Hi, I'm Heng Vitou
+<p align="center">
+  <img src="assets/banner.png" alt="Heng Vitou - Cybersecurity, Linux, systems and web" width="100%">
+</p>
 
-**Cybersecurity student · Python · Linux · Web development**
+Cybersecurity student building practical Linux, web, and security tools.
 
-I build practical tools to explore how software and systems work. My projects span Linux system monitoring, browser-based file processing, and educational cryptography—connecting my cybersecurity studies with hands-on development.
+<p>
+  <img src="https://img.shields.io/badge/Rust-161b22?style=flat&logo=rust&logoColor=efb078" alt="Rust">
+  <img src="https://img.shields.io/badge/Python-161b22?style=flat&logo=python&logoColor=82c9d7" alt="Python">
+  <img src="https://img.shields.io/badge/TypeScript-161b22?style=flat&logo=typescript&logoColor=82c9d7" alt="TypeScript">
+  <img src="https://img.shields.io/badge/React-161b22?style=flat&logo=react&logoColor=82c9d7" alt="React">
+  <img src="https://img.shields.io/badge/Linux-161b22?style=flat&logo=linux&logoColor=a3e6ba" alt="Linux">
+  <img src="https://img.shields.io/badge/Git-161b22?style=flat&logo=git&logoColor=efb078" alt="Git">
+</p>
 
-## Selected projects
+## Projects
 
-| Project | What it does | Technologies |
+| Project | What it does | Stack |
 | --- | --- | --- |
-| [AnyFormat](https://github.com/l0ee/anyformat) | Image and PDF conversion, SVG tracing, previews, and batch exports, with file processing on your device. | TypeScript, React, Web Workers |
-| [Cooler btop](https://github.com/l0ee/cooler-btop) | Linux terminal system monitoring with live telemetry and an optional local web dashboard. | Python, Textual, Linux |
-| [Caesar Cipher Tool](https://github.com/l0ee/caesar_tool_v4_final) | Educational Caesar and Vigenère ciphers, Caesar brute-force exploration, letter frequencies, and index of coincidence. | Python, JavaScript, HTML/CSS |
+| [AnyFormat](https://github.com/l0ee/anyformat) ([live](https://l0ee.github.io/anyformat/)) | Browser image and PDF converter with SVG tracing. Files stay on your device. | TypeScript, React |
+| [Cooler btop](https://github.com/l0ee/cooler-btop) | Native Rust Linux system monitor reading `/proc` and `/sys`, with an optional local web dashboard. | Rust, Linux, SQLite |
+| [Caesar Cipher Tool](https://github.com/l0ee/caesar_tool_v4_final) | Classical Caesar and Vigenère cipher toolkit with brute-force, frequency charts, and index of coincidence. | Python, JavaScript |
 
-[Try AnyFormat →](https://l0ee.github.io/anyformat/)
+## Focus
 
-## Technologies used in my projects
-
-Python · TypeScript · JavaScript · React · Linux · Git
-
-## Cybersecurity perspective
-
-I'm interested in understanding how applications handle data, how systems expose useful telemetry, and why classical ciphers do not provide modern security. These projects give me a practical way to explore those questions and document what I learn.
-
----
-
-Explore the repositories above for source code, setup instructions, and project details.
+- Local-first web tools that process user files in the browser
+- Linux system telemetry and low-overhead native monitoring
+- Hands-on cryptography and security fundamentals
